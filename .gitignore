@@ -1,3 +1,16 @@
 *.test
 *.prof
 coverage.out
+
+# Local working notes; not part of the published repo.
+/docs/
+
+# Example binaries built at the repo root by `go build ./examples/<name>`
+/basic
+/grid
+/dashboard
+/layout
+/color
+/brightness
+/linear-1d
+/linear-2d
